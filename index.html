@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AchievaStore</title>
+    <link rel="stylesheet" href="stlye1.css">
+    <link rel="icon" href="images/logo-2.png" type="images.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <header>
+        <div class="nav-1">
+            <span>
+                <p>About-us</p>
+                <p>Term and condition</p>
+                <p>Privacy Policy</p>
+                <p>Contact-us</p>
+            </span>
+            <span>
+                <p>Login</p>
+                <p>Register</p>
+            </span>
+        </div>
+        <div class="nav-2">
+            <img src="images/logo-2.png" id="logo" alt="">
+            <form>
+                <input type="search" placeholder="Search Product">
+            </form>
+            <div>
+                <i class="fa-regular fa-user"></i>
+                <i class="fa-regular fa-heart" id="heart"></i>
+                <i class="fa-solid fa-bag-shopping" id="cartIcon"></i>
+            </div>
+            <div class="menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+        <div class="nav-3 padding">
+            <a href=""><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#product-link"><i class="fa-solid fa-warehouse"></i> Product</a>
+            <a href=""><i class="fa-solid fa-warehouse"></i> All Room</a>
+            <a href="">Promotion</a>
+            <a href="">Catalog</a>
+            <a href="">Special Offer</a>
+        </div>
+        <div class="login">
+
+        </div>
+    </header>
+    <br>
+    <hr width="80%" style="margin: 0 9rem;">
+
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-summary">
+            <p>Subtotal: ₦<span id="cartSubtotal">0.00</span></p>
+            <p>Total: ₦<span id="cartTotal">0.00</span></p>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <section class="hero-page padding">
+        <h1>Elevate Your <br> Everyday Living</h1>
+        <button>Shop Now</button>
+    </section>
+    
+    <br>
+    <hr width="80%" style="margin: 0 9rem;">
+
+    <section class="detail padding">
+        <div>
+            <img src="images/smartphone.png" alt="">
+            <h3>Shoping Online</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit commodi, laborum aliquid esse numquam in accusantium, odio, tempore vel culpa cumque recusandae dolores quibusdam veritatis nisi? Laudantium in cum sed!</p>
+            <a href="">Explore our products</a>
+        </div>
+        <div>
+            <img src="images/mobile-shopping.png" alt="">
+            <h3>Sales & Discounts</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit commodi, laborum aliquid esse numquam in accusantium, odio, tempore vel culpa cumque recusandae dolores quibusdam veritatis nisi? Laudantium in cum sed!</p>
+            <a href="">Find deals today</a>
+        </div>
+        <div>
+            <img src="images/van.png" alt="">
+            <h3>Fast Delivery Nationwide</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit commodi, laborum aliquid esse numquam in accusantium, odio, tempore vel culpa cumque recusandae dolores quibusdam veritatis nisi? Laudantium in cum sed!</p>
+            <a href="">More information</a>
+        </div>
+        <div>
+            <img src="images/customer-service.png" alt="">
+            <h3>After-Sales Support</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit commodi, laborum aliquid esse numquam in accusantium, odio, tempore vel culpa cumque recusandae dolores quibusdam veritatis nisi? Laudantium in cum sed!</p>
+            <a href="">See conditions</a>
+        </div>
+    </section>
+
+    <div class="new-arrival-button padding">
+            <button>New Arrivals</button>
+            <button>See More Product! <i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    <section class="new-arrival padding">
+        <div class="new-arrival-product">
+            <div>
+                <img src="images/bathroom-8688132_1280-removebg-preview.png" alt="">
+                <p class="now-sales">Now on Sales</p>
+                <h1>Jacuzzi</h1>
+                <p>$400,00.00</p>
+                <p>$200,00.00</p>
+            </div>
+            <div>
+                <img src="images/bianca-chaise-sofa-sand-lifestyle-7-removebg-preview.png" alt="">
+                <p class="now-sales">Now on Sales</p>
+                <h1>Bianca-chaise-sofa</h1>
+                <p>$110,00.00</p>
+                <p>$90,00.00</p>
+            </div>
+            <div>
+                <img src="images/shower_head-removebg-preview.png" alt="">
+                <p class="now-sales">Now on Sales</p>
+                <h1>Shower-head</h1>
+                <p>$300,00.00</p>
+                <p>$150,00.00</p>
+            </div>
+            <div>
+                <img src="images/White-table-removebg-preview.png" alt="">
+                <p class="now-sales">Now on Sales</p>
+                <h1>Dinning table</h1>
+                <p>$500,00.00</p>
+                <p>$300,00.00</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="swiper banner1 padding">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="images/Light Grayish Orange Minimalist Funiture Presentation.png" alt=""></div>
+            <div class="swiper-slide"><img src="images/Yellow Illustrative Web Design Promotion Banner.png" alt=""></div>
+        </div>
+
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+    </div>
+
+    <section id="product-link" class="product-header padding">
+        <h1>Home Comfort & Convenience</h1>
+        <p>Everything You Need for a Complete Home</p>
+        <div>
+            <button class="products-btn" data-filter="all">All</button>
+            <button class="products-btn" data-filter="bed">Bed</button>
+            <button class="products-btn" data-filter="wardrobe">Wardrobe</button>
+            <button class="products-btn" data-filter="basin">Basin</button>
+            <button class="products-btn" data-filter="shower-heads">Shower & heads</button>
+            <button class="products-btn" data-filter="sofas">Sofas</button>
+            <button class="products-btn" data-filter="table-chairs">Tables & Chairs</button>
+            <button class="products-btn" data-filter="kitchen-sink">Kitchen & Sink</button>
+        </div>
+    </section>
+
+    <section class="product-items padding">
+        <div class="all bed product-item">
+            <img src="images/bed_2-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$170,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="170,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all wardrobe product-item">
+            <img src="images/wardrope3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$100,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="100,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all basin product-item">
+            <img src="images/basin_1-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>countertop wash basin</h1>
+            <p>$800,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="countertop wash basin" data-price="800,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all shower-heads product-item">
+            <img src="images/shower_3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$122,00.00&nbsp; <span>$80,00.00</span></p>
+            <button  data-name="Classic bed" data-price="122,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all sofas product-item">
+            <img src="images/sofas_1-removebg-preview (1).png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$120,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="120,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all kitchen-sink product-item">
+            <img src="images/sink1-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$130,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="130,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all table-chairs product-item">
+            <img src="images/table_1-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$102,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="102,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all bed product-item">
+            <img src="images/bed_5-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$130,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="130,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all wardrobe product-item">
+            <img src="images/wardrope4-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$100,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="100,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all basin product-item">
+            <img src="images/basin_2-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Pedestal Sink</h1>
+            <p>$30,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Pedestal Sink" data-price="30,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all shower-heads product-item">
+            <img src="images/shower_2-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$240,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="240,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all sofas product-item">
+            <img src="images/sofas_3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$200,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="200,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all kitchen-sink product-item">
+            <img src="images/sink2-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$10,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="10,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all table-chairs product-item">
+            <img src="images/table_2-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$112,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="112,00.00" class="add-cart-btn"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all bed product-item">
+            <img src="images/bed_5-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$149,00.00&nbsp; <span>$80,00.00</span></p>
+            <button 
+                data-name="Classic bed" data-price="149,00.00"><i class="fa-solid fa-cart-shopping" > &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all wardrobe product-item">
+            <img src="images/wardrope6-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$1500,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="1500,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all basin product-item">
+            <img src="images/basin_3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Wall-Hung Basin</h1>
+            <p>$20,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Wall-Hung Basin" data-price="20,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all shower-heads product-item">
+            <img src="images/shower_3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$60,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="60,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all sofas product-item">
+            <img src="images/sofas_4-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$110,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="110,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all kitchen-sink product-item">
+            <img src="images/sink3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$130,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="130,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all table-chairs product-item">
+            <img src="images/table_3-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$110,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="110,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all bed product-item">
+            <img src="images/bed_7-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$150,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="150,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+        <div class="all wardrobe product-item"> 
+            <img src="images/wardrope5-removebg-preview.png" alt="">
+            <p>-45%</p>
+            <h1>Classic bed</h1>
+            <p>$90,00.00&nbsp; <span>$80,00.00</span></p>
+            <button data-name="Classic bed" data-price="90,00.00"><i class="fa-solid fa-cart-shopping"> &nbsp;&nbsp;</i> ADD TO CART</button>
+            <div class="product-display">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h2>AchievaStore</h2>
+                <p>Your trusted source for stylish furniture & homeware.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Subscribe</h3>
+                <p>Get updates on new arrivals and offers.</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><img src="facebook-icon.png" alt="Facebook" /></a>
+                    <a href="#"><img src="twitter-icon.png" alt="Twitter" /></a>
+                    <a href="#"><img src="instagram-icon.png" alt="Instagram" /></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 AchievaStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="app.js"></script>
+</html>
